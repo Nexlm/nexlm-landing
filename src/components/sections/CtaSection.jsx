@@ -6,7 +6,7 @@ export function CtaSection() {
     <section id="early-access" className="glow-leaf glow-gold py-24 sm:py-36">
       <Container>
         <p className="eyebrow">Early access</p>
-        <h2 className="mt-5 max-w-5xl text-5xl font-extrabold leading-[0.92] tracking-tight sm:text-8xl">
+        <h2 className="mt-5 max-w-5xl text-4xl font-extrabold leading-[0.95] tracking-tight sm:text-6xl">
           Make XLM <span className="text-mint">spendable</span> in Naira.
         </h2>
         <p className="mt-6 max-w-xl text-lg text-soft">

@@ -21,7 +21,7 @@ export function Hero() {
           <LiveRate />
         </div>
 
-        <h1 className="mt-8 max-w-5xl text-[3.4rem] font-extrabold leading-[0.9] tracking-[-0.03em] text-paper sm:text-8xl">
+        <h1 className="mt-8 max-w-5xl text-4xl font-extrabold leading-[0.95] tracking-[-0.03em] text-paper sm:text-6xl">
           Trade XLM for Naira. <span className="text-gold">Escrow</span> on every trade.
         </h1>
 
@@ -43,7 +43,7 @@ export function Hero() {
         <dl className="mt-14 grid border-t border-line sm:grid-cols-3">
           {FACTS.map((f, i) => (
             <div key={f.label} className={`border-b border-line py-6 sm:border-b-0 ${i > 0 ? 'sm:border-l sm:border-line sm:pl-8' : ''}`}>
-              <dt className={`font-display text-5xl font-extrabold tracking-tight ${f.gold ? 'text-gold' : 'text-paper'}`}>{f.value}</dt>
+              <dt className={`font-display text-3xl font-extrabold tracking-tight ${f.gold ? 'text-gold' : 'text-paper'}`}>{f.value}</dt>
               <dd className="mt-2 text-soft">{f.label}</dd>
               <dd className="mt-0.5 font-mono text-[11px] text-moss">{f.note}</dd>
             </div>

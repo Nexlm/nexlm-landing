@@ -16,7 +16,7 @@ export default function NotFoundPage() {
     <section className="glow-leaf flex min-h-[70vh] items-center py-20">
       <Container>
         <p className="eyebrow">Error 404</p>
-        <h1 className="mt-5 max-w-4xl text-6xl font-extrabold leading-[0.92] tracking-tight sm:text-8xl">
+        <h1 className="mt-5 max-w-4xl text-5xl font-extrabold leading-[0.95] tracking-tight sm:text-6xl">
           This page wandered <span className="text-gold">off-chain</span>.
         </h1>
         <p className="mt-6 text-lg text-soft">The link may be broken or the page may have moved.</p>

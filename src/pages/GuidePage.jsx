@@ -41,7 +41,7 @@ export default function GuidePage() {
           <p className="eyebrow mt-8">
             {guide.category} · {guide.readMinutes} min read · updated {updated}
           </p>
-          <h1 className="mt-5 text-5xl font-extrabold leading-[0.95] tracking-tight sm:text-6xl">{guide.title}</h1>
+          <h1 className="mt-5 text-4xl font-extrabold leading-[0.95] tracking-tight sm:text-5xl">{guide.title}</h1>
           <p className="mt-6 text-xl leading-relaxed text-soft">{guide.summary}</p>
         </Container>
       </section>

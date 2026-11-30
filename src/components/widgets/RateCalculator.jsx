@@ -86,7 +86,7 @@ export function RateCalculator() {
 
       <div className="mt-6 border-t border-line pt-5">
         <p className="font-mono text-[11px] uppercase tracking-[0.14em] text-moss">You {direction === 'xlm-to-ngn' ? 'receive about' : 'get about'}</p>
-        <p className="mt-2 font-display text-5xl font-extrabold tracking-tight text-paper" aria-live="polite">
+        <p className="mt-2 font-display text-4xl font-extrabold tracking-tight text-paper" aria-live="polite">
           {direction === 'xlm-to-ngn' ? formatNgn(result) : formatXlm(result, 7)}
         </p>
         <p className="mt-2 text-xs text-moss">₦0 trading fees. Final price depends on the offer you choose.</p>

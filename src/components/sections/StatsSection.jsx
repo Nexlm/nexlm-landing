@@ -25,7 +25,7 @@ export function StatsSection() {
         <dl className="hairline-3 mt-14">
           {STATS.map((s) => (
             <div key={s.label}>
-              <dt className={cn('font-display text-6xl font-extrabold tracking-tight tabular-nums', s.tone ?? 'text-paper')}>{s.value}</dt>
+              <dt className={cn('font-display text-4xl font-extrabold tracking-tight tabular-nums', s.tone ?? 'text-paper')}>{s.value}</dt>
               <dd className="mt-3 text-soft">{s.label}</dd>
             </div>
           ))}
