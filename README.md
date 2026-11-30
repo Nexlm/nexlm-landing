@@ -1,5 +1,9 @@
 # Nexlm Landing
 
+[![CI](https://github.com/Nexlm/nexlm-landing/actions/workflows/ci.yml/badge.svg)](https://github.com/Nexlm/nexlm-landing/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+[![Live site](https://img.shields.io/badge/site-nexlm--landing.vercel.app-2ea44f)](https://nexlm-landing.vercel.app)
+
 Marketing website for **Nexlm**, the peer-to-peer XLM ↔ Naira exchange built on Stellar.
 
 It explains how trading works, the on-chain escrow model, fees, security and the roadmap, and collects early-access sign-ups.
@@ -91,3 +95,7 @@ The site is a static SPA. `vercel.json` adds SPA rewrites, long-lived caching fo
 npm run build
 # deploy dist/
 ```
+
+## License
+
+[MIT](LICENSE)
