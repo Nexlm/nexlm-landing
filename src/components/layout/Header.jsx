@@ -7,7 +7,6 @@ import { cn } from '../../lib/cn.js';
 import { Button } from '../ui/Button.jsx';
 import { Container } from '../ui/Container.jsx';
 import { Logo } from '../ui/Logo.jsx';
-import { AnnouncementBar } from './AnnouncementBar.jsx';
 
 export function Header() {
   const [open, setOpen] = useState(false);
@@ -29,7 +28,6 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-50 border-b border-line bg-ink/85 backdrop-blur">
-      <AnnouncementBar />
       <Container className="flex h-16 items-center justify-between">
         <div className="flex items-center gap-8">
           <Logo />

@@ -10,7 +10,7 @@ export function CtaSection() {
           Make XLM <span className="text-mint">spendable</span> in Naira.
         </h2>
         <p className="mt-6 max-w-xl text-lg text-soft">
-          We&apos;re onboarding traders in waves on Stellar testnet. Join the list and we&apos;ll send your invite as soon as your spot opens.
+          We&apos;re onboarding traders in waves. Join the list and we&apos;ll send your invite as soon as your spot opens.
         </p>
         <div className="mt-10">
           <WaitlistForm />
