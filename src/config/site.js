@@ -13,7 +13,9 @@ export const site = {
   docsUrl: stripSlash(env.VITE_DOCS_URL || 'https://nexlm-docs.vercel.app'),
   githubUrl: 'https://github.com/Nexlm',
   supportEmail: 'support@nexlm.app',
-  waitlistEndpoint: env.VITE_WAITLIST_ENDPOINT || '',
+  // Set VITE_WAITLIST_ENDPOINT to "none" to fall back to a mailto: link.
+  waitlistEndpoint:
+    env.VITE_WAITLIST_ENDPOINT === 'none' ? '' : env.VITE_WAITLIST_ENDPOINT || 'https://nexlm-server.vercel.app/api/waitlist',
 };
 
 export const appLinks = {
