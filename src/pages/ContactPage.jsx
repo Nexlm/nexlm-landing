@@ -1,6 +1,7 @@
-import { BookOpen, Github, LifeBuoy, ShieldAlert } from 'lucide-react';
+import { BookOpen, LifeBuoy, ShieldAlert } from 'lucide-react';
 import { PageHero } from '../components/layout/PageHero.jsx';
 import { Container } from '../components/ui/Container.jsx';
+import { GithubIcon } from '../components/ui/GithubIcon.jsx';
 import { WaitlistForm } from '../components/widgets/WaitlistForm.jsx';
 import { site } from '../config/site.js';
 import { useDocumentTitle } from '../hooks/useDocumentTitle.js';
@@ -10,7 +11,7 @@ const CHANNELS = [
   { icon: LifeBuoy, title: 'Trade support', body: 'Problems with a trade, deposit or withdrawal. Include your trade ID.', href: `mailto:${site.supportEmail}`, cta: site.supportEmail },
   { icon: ShieldAlert, title: 'Security reports', body: 'Report vulnerabilities privately. Please do not open public issues.', href: 'mailto:security@nexlm.app', cta: 'security@nexlm.app' },
   { icon: BookOpen, title: 'Documentation', body: 'Guides for traders and technical docs for developers.', href: site.docsUrl, cta: 'Read the docs' },
-  { icon: Github, title: 'Open source', body: 'Follow development and read the code on GitHub.', href: site.githubUrl, cta: 'github.com/Nexlm' },
+  { icon: GithubIcon, title: 'Open source', body: 'Follow development and read the code on GitHub.', href: site.githubUrl, cta: 'github.com/Nexlm' },
 ];
 
 export default function ContactPage() {

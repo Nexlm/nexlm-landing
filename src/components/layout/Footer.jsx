@@ -1,8 +1,9 @@
-import { Github, Mail } from 'lucide-react';
+import { Mail } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { site } from '../../config/site.js';
 import { footerNav } from '../../data/navigation.js';
 import { Container } from '../ui/Container.jsx';
+import { GithubIcon } from '../ui/GithubIcon.jsx';
 import { Logo } from '../ui/Logo.jsx';
 
 export function Footer() {
@@ -22,7 +23,7 @@ export function Footer() {
           </div>
           <div className="mt-6 flex gap-2">
             <a href={site.githubUrl} target="_blank" rel="noreferrer" className="rounded border border-line p-2 text-moss hover:text-paper" aria-label="Nexlm on GitHub">
-              <Github className="h-4 w-4" />
+              <GithubIcon className="h-4 w-4" />
             </a>
             <a href={`mailto:${site.supportEmail}`} className="rounded border border-line p-2 text-moss hover:text-paper" aria-label="Email Nexlm support">
               <Mail className="h-4 w-4" />
